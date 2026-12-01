@@ -1,6 +1,6 @@
 # Report: public contracting in Bolívar, SECOP II (2022–2025)
 
-Generated 2026-11-23 by `python run.py` from datos.gov.co. Numbers change as entities keep registering contracts and amendments. Values are in COP *miles de millones* (10^9 pesos), column `_cop_mm`.
+Generated 2026-12-01 by `python run.py` from datos.gov.co. Numbers change as entities keep registering contracts and amendments. Values are in COP *miles de millones* (10^9 pesos), column `_cop_mm`.
 
 - Contracts signed 2022–2025 by **127** public bodies in Bolívar: **102,146**.
 - Contratación directa: **82.9%** of contracts, **33.9%** of contract value.
@@ -65,8 +65,8 @@ Query: [`sql/03_adiciones_por_modalidad.sql`](sql/03_adiciones_por_modalidad.sql
 | modalidad | contratos | con_adicion | pct_con_adicion | pct_max | adiciones_por_contrato_adicionado | pct_con_prorroga |
 |---|---:|---:|---:|---:|---:|---:|
 | Directa | 84,690 | 10,610 | 12.5 | 19.8 | 1.24 | 16.5 |
-| Régimen especial | 11,333 | 1,938 | 17.1 | 18 | 1.86 | 9.4 |
-| Competitiva | 6,116 | 1,418 | 23.2 | 26.5 | 1.34 | 17.3 |
+| Régimen especial | 11,333 | 1,938 | 17.1 | 18 | 1.86 | 9.3 |
+| Competitiva | 6,116 | 1,421 | 23.2 | 26.5 | 1.34 | 17.3 |
 | Otra | 7 | 0 | 0 | 0 |  | 28.6 |
 
 ## Q2b. Bodies (300+ contracts) where contracts most often get value additions.
@@ -87,7 +87,7 @@ Query: [`sql/04_adiciones_por_entidad.sql`](sql/04_adiciones_por_entidad.sql)
 | GRUPO INTENDENCIA REGIONAL CARIBE | 1,203 | 78.2 | 314 | 26.1 |
 | PARQUES NACIONALES NATURALES DE COLOMBIA - DIRECCION TERRITORIAL CARIBE | 1,561 | 82.6 | 355 | 22.7 |
 | PERSONERIA DISTRITAL DE CARTAGENA | 1,335 | 97.9 | 296 | 22.2 |
-| ALCALDÍA DEL DISTRITO TURÍSTICO Y CULTURAL DE CARTAGENA DE INDIAS | 29,151 | 96.5 | 5,783 | 19.8 |
+| ALCALDÍA DEL DISTRITO TURÍSTICO Y CULTURAL DE CARTAGENA DE INDIAS | 29,151 | 96.5 | 5,785 | 19.8 |
 | INSTITUCION UNIVERSITARIA BELLAS ARTES Y CIENCIAS DE BOLIVAR | 774 | 75.6 | 135 | 17.4 |
 | DISTRISEGURIDAD | 1,126 | 97.2 | 195 | 17.3 |
 
