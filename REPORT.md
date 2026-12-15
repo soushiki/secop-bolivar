@@ -1,6 +1,6 @@
 # Report: public contracting in Bolívar, SECOP II (2022–2025)
 
-Generated 2026-12-08 by `python run.py` from datos.gov.co. Numbers change as entities keep registering contracts and amendments. Values are in COP *miles de millones* (10^9 pesos), column `_cop_mm`.
+Generated 2026-12-15 by `python run.py` from datos.gov.co. Numbers change as entities keep registering contracts and amendments. Values are in COP *miles de millones* (10^9 pesos), column `_cop_mm`.
 
 - Contracts signed 2022–2025 by **127** public bodies in Bolívar: **102,146**.
 - Contratación directa: **82.9%** of contracts, **33.9%** of contract value.
